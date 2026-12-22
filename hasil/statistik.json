@@ -1,0 +1,25 @@
+{
+ "dev_derau": 63,
+ "n_dev": 152,
+ "dev_halaman": 13107,
+ "uji_halaman": 8222,
+ "token_latih": 58362,
+ "token_berlabel": 2571,
+ "uji_derau": 89,
+ "uji_derau_tipe": {
+  "UUDrt": 0,
+  "UU": 73,
+  "Perpu": 0,
+  "PP": 16
+ },
+ "uji_rentang_tahun": [
+  1946,
+  2026
+ ],
+ "dev_rentang_tahun": [
+  1981,
+  2026
+ ],
+ "uji_hal_median": 22,
+ "dev_hal_median": 56
+}

@@ -1,0 +1,52 @@
+{
+ "derau": {
+  "uji": 89,
+  "n_uji": 190
+ },
+ "derau_periode": {
+  "sebelum 2000": {
+   "n": 37,
+   "berderau": 1
+  },
+  "2000-2014": {
+   "n": 45,
+   "berderau": 8
+  },
+  "2015 ke atas": {
+   "n": 108,
+   "berderau": 80
+  }
+ },
+ "dev_periode": {
+  "2015 ke atas": 67,
+  "2000-2014": 70,
+  "sebelum 2000": 15
+ },
+ "dev_bentuk": {
+  "PP": 18,
+  "UU": 125,
+  "Perpu": 3,
+  "Permen PKP": 5,
+  "Permendikbud": 1
+ },
+ "judul": {
+  "galat": 52,
+  "kosong": 10,
+  "mirip_ge95": 26,
+  "mirip_80_95": 9,
+  "di_bawah_80": 7
+ },
+ "galat_total": 154,
+ "galat_kosong": 90,
+ "audit": {
+  "ekstraksi": 9,
+  "salah ketik dokumen": 1,
+  "portal": 12
+ },
+ "presisi_non_judul": {
+  "terhadap_portal": 0.974477958236659,
+  "setelah_audit": 0.9895591647331786,
+  "tp": 840,
+  "prediksi": 862
+ }
+}
