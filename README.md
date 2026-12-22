@@ -41,4 +41,4 @@ Only the paths in `data.py` and `analisis.py` differ from the working copy used 
 
 ## License
 
-<!-- the authors choose a license before publication -->
+Released under the MIT License (see `LICENSE`).
