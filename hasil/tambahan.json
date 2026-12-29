@@ -40,8 +40,8 @@
    "tahun": {
     "aturan": 166,
     "crf": 4,
-    "turunan": 15,
-    "kosong": 5
+    "turunan": 16,
+    "kosong": 4
    },
    "tentang": {
     "aturan": 174,
@@ -77,7 +77,7 @@
    "tahun": {
     "aturan": 163,
     "crf": 4,
-    "turunan": 15
+    "turunan": 16
    },
    "tentang": {
     "aturan": 137,

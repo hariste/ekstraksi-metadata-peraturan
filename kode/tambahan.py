@@ -30,13 +30,14 @@ def asal_hybrid(doc, tagger):
     """Dari mana setiap nilai hybrid berasal: aturan, CRF, tahun dari tanggal, atau kosong."""
     r, n = metode.aturan(doc, True), metode.ner(doc, tagger, True)
     asal = {}
+    tgl_ada = metode.valid("tgl_penetapan", r["tgl_penetapan"]) or metode.valid("tgl_penetapan", n["tgl_penetapan"])
     for k in ATRIBUT:
         if metode.valid(k, r[k]):
             asal[k] = "aturan"
         elif metode.valid(k, n[k]):
             asal[k] = "crf"
-        elif k == "tahun" and r["tgl_penetapan"] and metode.valid("tgl_penetapan", r["tgl_penetapan"]):
-            asal[k] = "turunan"
+        elif k == "tahun" and tgl_ada:
+            asal[k] = "turunan"      # tanggal penetapan akhir hybrid (aturan atau CRF) dipakai, sama dengan metode.hybrid
         else:
             asal[k] = "kosong"
     return asal
